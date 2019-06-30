@@ -1,6 +1,4 @@
-# Participation Guide
-
-## 참여 가이드
+## 프로젝트 참여 가이드
 
 > 저희 프로젝트는 git-flow와 github-pull-request를 사용하여 누구에게나 프로젝트 참여의 가능성을 열어두고 있습니다
 
@@ -44,6 +42,9 @@ $ git push origin feature/new-component-myid
 ```
 
 - 내 깃허브 저장소로 들어와서 업로드 된것을 확인하면 upstream 저장소의 develop 저장소에 반영될 수 잇도록 pull request 날립니다.
+
+![](https://firebasestorage.googleapis.com/v0/b/incheon-devs.appspot.com/o/public%2Fparticipation-pr.png?alt=media&token=6f24de7e-8637-4500-b9cc-bcc8f51cbea1)
+
 
 - 코드리뷰를 진행하고 수정 및 반영되면 내 저장소의 develop에도 동기화 합니다.
 
