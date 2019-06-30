@@ -4,7 +4,7 @@
 
 - 프로젝트를 fork 합니다. (incheonjs/react-idevs-materialui-admin-one 저장소)
 
-- 재 저장소에서 fork된 프로젝트를 로컬에 clone 받거나 download 합니다.
+- fork된 내 Github 저장소에서 프로젝트를 로컬에 clone 받거나 download 합니다.
 
 ```shell
 $ git clone https://github.com/[내 깃헙 아이디]/react-idevs-materialui-admin-one.git
